@@ -2,7 +2,7 @@
 <h3 align="center">React | C# / .NET | MongoDB | Express | Node.js</h3>
 
 <p align="center">
-  Results-driven Software Developer with <b>1.5 years of experience</b> building scalable full-stack web applications.
+  Results-driven Software Developer experienced in building scalable full-stack web applications.
 </p>
 
 ---
